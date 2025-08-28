@@ -19,3 +19,4 @@ Los programas desarrollados en c++ y java toman dos entradas de tipo numericas y
     # Ejecutar el programa de c++
     ./clase 
 ```
+Prueba 2
